@@ -1,1 +1,11 @@
 node_modules
+_calculator_zip/
+_profile_zip/
+_stitch_qamqor/
+index.html
+styles.css
+script.js
+serve.ps1
+mcp.json
+*.png
+.playwright-mcp/
