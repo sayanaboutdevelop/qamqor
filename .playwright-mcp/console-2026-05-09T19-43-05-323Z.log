@@ -1,0 +1,7 @@
+[   10721ms] [ERROR] Failed to fetch RSC payload for http://127.0.0.1:3000/dashboard/guardian. Falling back to browser navigation. Error: Failed to read a RSC payload created by a development version of React on the server while using a production version on the client. Always use matching versions on the server and the client.
+    at http://127.0.0.1:3000/_next/static/chunks/255-38b49df12a94ee57.js:1:151459
+    at t (http://127.0.0.1:3000/_next/static/chunks/255-38b49df12a94ee57.js:1:151952) @ http://127.0.0.1:3000/_next/static/chunks/255-38b49df12a94ee57.js:0
+[   10727ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:3000/_next/static/chunks/app-pages-internals.js:0
+[   10837ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:3000/_next/static/css/app/layout.css?v=1778355796061:0
+[   10843ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:3000/_next/static/chunks/main-app.js?v=1778355796061:0
+[   10845ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:3000/_next/static/chunks/app-pages-internals.js:0

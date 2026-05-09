@@ -1,0 +1,73 @@
+- generic [active] [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e52] [cursor=pointer]:
+    - img [ref=e53]
+  - alert [ref=e56]
+  - main [ref=e212]:
+    - generic [ref=e213]:
+      - generic [ref=e215]:
+        - generic [ref=e216]:
+          - paragraph [ref=e217]: Qamqor
+          - heading "Менің күнім" [level=1] [ref=e218]
+          - paragraph [ref=e219]: Мария Ивановна
+        - generic [ref=e220]:
+          - button "ru" [ref=e221] [cursor=pointer]
+          - button "kz" [ref=e222] [cursor=pointer]
+          - button "Шығу" [ref=e223] [cursor=pointer]
+      - generic [ref=e224]:
+        - generic [ref=e225]:
+          - generic [ref=e226]:
+            - button "emergency_home Қамқоршыны шақыру +77010000001" [ref=e227] [cursor=pointer]:
+              - generic [ref=e228]: emergency_home
+              - paragraph [ref=e229]: Қамқоршыны шақыру
+              - paragraph [ref=e230]: "+77010000001"
+            - button "my_location Локацияны жаңарту 43.2389, 76.8897" [ref=e231] [cursor=pointer]:
+              - generic [ref=e232]: my_location
+              - paragraph [ref=e233]: Локацияны жаңарту
+              - paragraph [ref=e234]: 43.2389, 76.8897
+          - generic [ref=e235]:
+            - heading "Дәрілер" [level=2] [ref=e236]
+            - generic [ref=e237]:
+              - article [ref=e238]:
+                - generic [ref=e239]:
+                  - generic [ref=e240]:
+                    - heading "Амлодипин" [level=3] [ref=e241]
+                    - paragraph [ref=e242]: 5 мг · 08:00
+                    - paragraph [ref=e243]: Контроль артериального давления
+                  - button "Дәріні қабылдадым" [ref=e244] [cursor=pointer]
+              - article [ref=e245]:
+                - generic [ref=e246]:
+                  - generic [ref=e247]:
+                    - heading "Метформин" [level=3] [ref=e248]
+                    - paragraph [ref=e249]: 500 мг · 13:00
+                    - paragraph [ref=e250]: Контроль уровня сахара
+                  - button "Қабылданды" [disabled] [ref=e251]
+              - article [ref=e252]:
+                - generic [ref=e253]:
+                  - generic [ref=e254]:
+                    - heading "Витамин D" [level=3] [ref=e255]
+                    - paragraph [ref=e256]: 1000 МЕ · 20:00
+                    - paragraph [ref=e257]: Поддержка костной ткани
+                  - button "Дәріні қабылдадым" [ref=e258] [cursor=pointer]
+        - generic [ref=e259]:
+          - generic [ref=e260]:
+            - heading "Жалпы ақпарат" [level=2] [ref=e261]
+            - generic [ref=e262]:
+              - generic [ref=e263]:
+                - paragraph [ref=e264]: Жасы
+                - paragraph [ref=e265]: "72"
+              - generic [ref=e266]:
+                - paragraph [ref=e267]: Денсаулық туралы жазба
+                - paragraph [ref=e268]: Гипертония, контроль сахара. Аллергия на пенициллин.
+              - generic [ref=e269]:
+                - paragraph [ref=e270]: Шұғыл байланыс
+                - paragraph [ref=e271]: Айжан Садыкова, +77010000001
+          - generic [ref=e272]:
+            - generic [ref=e273]:
+              - generic [ref=e274]:
+                - heading "ИИ-ассистент" [level=2] [ref=e275]
+                - paragraph [ref=e276]: Ассистент жауабы анықтамалық, дәрігерді алмастырмайды.
+              - generic [ref=e278]: support_agent
+            - generic [ref=e280]: Я ассистент этого приложения, чем могу помочь
+            - generic [ref=e281]:
+              - textbox "Денсаулық немесе дәрі туралы сұраңыз..." [ref=e282]
+              - button "Жіберу" [ref=e283] [cursor=pointer]

@@ -1,0 +1,91 @@
+- generic [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e52] [cursor=pointer]:
+    - img [ref=e53]
+  - alert [ref=e56]
+  - main [ref=e60]:
+    - generic [ref=e61]:
+      - generic [ref=e62]:
+        - generic [ref=e63]:
+          - paragraph [ref=e64]: Qamqor
+          - heading "Қамқоршы кабинеті" [level=1] [ref=e147]
+          - paragraph [ref=e66]: Айжан Садыкова
+        - generic [ref=e67]:
+          - button "ru" [ref=e68] [cursor=pointer]
+          - button "kz" [active] [ref=e69] [cursor=pointer]
+          - button "Шығу" [ref=e148] [cursor=pointer]
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - article [ref=e74]:
+              - generic [ref=e75]: favorite
+              - paragraph [ref=e76]: Жалпы ақпарат
+              - paragraph [ref=e77]: Мария Ивановна
+              - paragraph [ref=e78]: 72 лет
+            - article [ref=e79]:
+              - generic [ref=e80]: task_alt
+              - paragraph [ref=e81]: Қабылданды
+              - paragraph [ref=e82]: "1"
+              - paragraph [ref=e83]: Дәрілер
+            - article [ref=e84]:
+              - generic [ref=e85]: schedule
+              - paragraph [ref=e86]: Қабылдау керек
+              - paragraph [ref=e87]: "2"
+              - paragraph [ref=e88]: Дәрілер
+          - generic [ref=e89]:
+            - generic [ref=e90]:
+              - generic [ref=e91]:
+                - generic [ref=e92]:
+                  - heading "Геолокация" [level=2] [ref=e93]
+                  - paragraph [ref=e94]: 10.05.2026, 00:33:58
+                - generic [ref=e95]: location_on
+              - generic [ref=e96]:
+                - generic [ref=e100]: elderly
+                - generic [ref=e101]: 43.2389, 76.8897
+            - generic [ref=e102]:
+              - heading "Жалпы ақпарат" [level=2] [ref=e149]
+              - generic [ref=e104]:
+                - generic [ref=e105]:
+                  - paragraph [ref=e106]: Телефон
+                  - paragraph [ref=e107]: "+77020000002"
+                - generic [ref=e108]:
+                  - paragraph [ref=e109]: Шұғыл байланыс
+                  - paragraph [ref=e110]: "+77010000001"
+                - generic [ref=e111]:
+                  - paragraph [ref=e112]: Денсаулық туралы жазба
+                  - paragraph [ref=e113]: Гипертония, контроль сахара. Аллергия на пенициллин.
+          - generic [ref=e114]:
+            - heading "Дәрілер" [level=2] [ref=e150]
+            - generic [ref=e116]:
+              - article [ref=e117]:
+                - generic [ref=e118]:
+                  - heading "Амлодипин" [level=3] [ref=e119]
+                  - generic [ref=e120]: schedule
+                - paragraph [ref=e121]: 5 мг · 08:00
+                - paragraph [ref=e122]: Контроль артериального давления
+              - article [ref=e123]:
+                - generic [ref=e124]:
+                  - heading "Метформин" [level=3] [ref=e125]
+                  - generic [ref=e126]: check_circle
+                - paragraph [ref=e127]: 500 мг · 13:00
+                - paragraph [ref=e128]: Контроль уровня сахара
+              - article [ref=e129]:
+                - generic [ref=e130]:
+                  - heading "Витамин D" [level=3] [ref=e131]
+                  - generic [ref=e132]: schedule
+                - paragraph [ref=e133]: 1000 МЕ · 20:00
+                - paragraph [ref=e134]: Поддержка костной ткани
+        - generic [ref=e135]:
+          - generic [ref=e136]:
+            - generic [ref=e137]:
+              - heading "ИИ-ассистент" [level=2] [ref=e138]
+              - paragraph [ref=e139]: Ассистент жауабы анықтамалық, дәрігерді алмастырмайды.
+            - generic [ref=e141]: support_agent
+          - generic [ref=e142]:
+            - generic [ref=e143]: Я ассистент этого приложения, чем могу помочь
+            - generic [ref=e151]: Амлодипин қашан ішу керек?
+            - generic [ref=e152]: "Демо-ответ: принимайте лекарства только по назначенному врачом графику. Не меняйте дозировку самостоятельно, а при опасных симптомах обратитесь за срочной медицинской помощью."
+            - generic [ref=e153]: не
+            - generic [ref=e154]: "Демо-ответ: принимайте лекарства только по назначенному врачом графику. Не меняйте дозировку самостоятельно, а при опасных симптомах обратитесь за срочной медицинской помощью."
+          - generic [ref=e144]:
+            - textbox "Денсаулық немесе дәрі туралы сұраңыз..." [ref=e155]
+            - button "Жіберу" [ref=e156] [cursor=pointer]

@@ -1,0 +1,6 @@
+{
+  "/api/assistant/route": "app/api/assistant/route.js",
+  "/page": "app/page.js",
+  "/dashboard/elder/page": "app/dashboard/elder/page.js",
+  "/dashboard/guardian/page": "app/dashboard/guardian/page.js"
+}

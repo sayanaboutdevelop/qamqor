@@ -1,0 +1,44 @@
+- generic [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - generic [ref=e6]:
+            - generic [ref=e7]: Qamqor
+            - paragraph [ref=e8]: Забота рядом
+          - generic [ref=e9]:
+            - button "ru" [ref=e10] [cursor=pointer]
+            - button "kz" [ref=e11] [cursor=pointer]
+        - generic [ref=e12]:
+          - heading "Спокойная связь между пожилым человеком и опекуном" [level=1] [ref=e13]
+          - paragraph [ref=e14]: Регистрация по ролям, контроль лекарств, геолокация и медицинский ИИ-ассистент в одном простом интерфейсе.
+        - generic [ref=e15]:
+          - generic [ref=e16]:
+            - generic [ref=e17]: location_on
+            - paragraph [ref=e18]: Геолокация
+          - generic [ref=e19]:
+            - generic [ref=e20]: medication
+            - paragraph [ref=e21]: Лекарства
+          - generic [ref=e22]:
+            - generic [ref=e23]: support_agent
+            - paragraph [ref=e24]: ИИ-ассистент
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - generic [ref=e28]:
+            - button "Опекун" [ref=e29] [cursor=pointer]
+            - button "Пожилой человек" [ref=e30] [cursor=pointer]
+          - button "Зарегистрироваться" [ref=e57] [cursor=pointer]
+        - heading "Войти" [level=2] [ref=e58]
+        - generic [ref=e33]:
+          - generic [ref=e40]:
+            - text: Логин
+            - textbox "Логин" [ref=e41]: guardian
+          - generic [ref=e42]:
+            - text: Пароль
+            - textbox "Пароль" [ref=e43]: "1234"
+        - generic [ref=e44]:
+          - button "Войти" [ref=e59] [cursor=pointer]
+          - button "Заполнить демо" [active] [ref=e46] [cursor=pointer]
+  - button "Open Next.js Dev Tools" [ref=e52] [cursor=pointer]:
+    - img [ref=e53]
+  - alert [ref=e56]

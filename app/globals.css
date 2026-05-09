@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #f8f9fa;
+  color: #191c1d;
+  font-family: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", var(--font-inter), sans-serif;
+  text-rendering: geometricPrecision;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 1, "wght" 500, "GRAD" 0, "opsz" 24;
+  font-size: 24px;
+  line-height: 1;
+  user-select: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+* {
+  border-color: rgba(19, 35, 29, 0.08);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: #d5e3ff;
+  color: #001c3b;
+}
+
+.qamqor-card {
+  border: 1px solid rgba(195, 198, 209, 0.7);
+  background: #ffffff;
+  box-shadow: 0 8px 32px rgba(0, 52, 102, 0.08);
+}
+
+.qamqor-focus:focus {
+  outline: 4px solid rgba(166, 200, 255, 0.8);
+  outline-offset: 2px;
+}

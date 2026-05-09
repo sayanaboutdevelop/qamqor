@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Qamqor - Главный экран</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: 500; /* Thick stroke for elderly visibility */
+            font-style: normal;
+            font-size: 24px; /* Default size, overridden by Tailwind */
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+    </style>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#002023",
+                    "on-tertiary-container": "#b1bdbd",
+                    "tertiary-container": "#424d4d",
+                    "on-secondary-fixed-variant": "#004f55",
+                    "error-container": "#ffdad6",
+                    "primary-container": "#1a4b84",
+                    "background": "#f8f9fa",
+                    "secondary-fixed-dim": "#7ed4dd",
+                    "tertiary-fixed": "#d9e5e5",
+                    "surface-bright": "#f8f9fa",
+                    "on-primary": "#ffffff",
+                    "on-surface-variant": "#424750",
+                    "on-error": "#ffffff",
+                    "on-secondary-container": "#006d76",
+                    "on-primary-fixed-variant": "#144780",
+                    "on-tertiary": "#ffffff",
+                    "primary": "#003466",
+                    "tertiary-fixed-dim": "#bdc9c9",
+                    "on-surface": "#191c1d",
+                    "inverse-surface": "#2e3132",
+                    "surface-container-low": "#f3f4f5",
+                    "surface-tint": "#335f99",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#97edf7",
+                    "secondary": "#006971",
+                    "outline": "#737781",
+                    "error": "#ba1a1a",
+                    "on-background": "#191c1d",
+                    "inverse-primary": "#a6c8ff",
+                    "surface-variant": "#e1e3e4",
+                    "surface-container-high": "#e7e8e9",
+                    "surface": "#f8f9fa",
+                    "on-primary-fixed": "#001c3b",
+                    "inverse-on-surface": "#f0f1f2",
+                    "primary-fixed": "#d5e3ff",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#3e4949",
+                    "primary-fixed-dim": "#a6c8ff",
+                    "on-tertiary-fixed": "#131d1e",
+                    "on-primary-container": "#93bcfc",
+                    "surface-container-highest": "#e1e3e4",
+                    "tertiary": "#2b3637",
+                    "surface-dim": "#d9dadb",
+                    "surface-container": "#edeeef",
+                    "secondary-fixed": "#9af0fa",
+                    "on-secondary": "#ffffff",
+                    "outline-variant": "#c3c6d1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "1.25rem",
+                    "space-xs": "0.5rem",
+                    "space-md": "1.5rem",
+                    "space-lg": "2rem",
+                    "space-sm": "1rem",
+                    "gutter": "1.5rem",
+                    "space-xl": "3rem",
+                    "margin-desktop": "5rem"
+            },
+            "fontFamily": {
+                    "label-lg": ["Atkinson Hyperlegible Next", "sans-serif"],
+                    "body-lg-mobile": ["Atkinson Hyperlegible Next", "sans-serif"],
+                    "body-lg": ["Atkinson Hyperlegible Next", "sans-serif"],
+                    "body-md": ["Atkinson Hyperlegible Next", "sans-serif"],
+                    "headline-lg": ["Atkinson Hyperlegible Next", "sans-serif"],
+                    "headline-lg-mobile": ["Atkinson Hyperlegible Next", "sans-serif"],
+                    "headline-md": ["Atkinson Hyperlegible Next", "sans-serif"]
+            },
+            "fontSize": {
+                    "label-lg": ["18px", { "lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "600" }],
+                    "body-lg-mobile": ["20px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                    "body-lg": ["20px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                    "body-md": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                    "headline-lg": ["36px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                    "headline-lg-mobile": ["30px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                    "headline-md": ["28px", { "lineHeight": "1.3", "fontWeight": "700" }]
+            }
+          }
+        }
+      }
+    </script>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-lg">
+<!-- TopAppBar -->
+<header class="bg-surface sticky top-0 z-40 bg-surface-container-highest shadow-sm flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-space-sm">
+<h1 class="font-headline-lg text-headline-lg-mobile text-primary tracking-tight">Qamqor</h1>
+<div class="flex items-center">
+<button aria-label="Profile" class="w-12 h-12 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors">
+<span aria-hidden="true" class="material-symbols-outlined text-primary text-3xl">account_circle</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-[1040px] mx-auto px-margin-mobile md:px-margin-desktop py-space-md pb-[120px] flex flex-col gap-space-lg">
+<!-- Emergency SOS Button (Highest Priority) -->
+<section>
+<button class="w-full min-h-[72px] bg-error text-on-error rounded-xl flex items-center justify-center gap-space-sm shadow-[0_8px_16px_rgba(186,26,26,0.2)] active:scale-95 transition-transform duration-150 ease-in-out border-2 border-transparent focus:border-on-error">
+<span aria-hidden="true" class="material-symbols-outlined text-[36px]" style="font-variation-settings: 'FILL' 1;">emergency</span>
+<span class="font-headline-md text-headline-md uppercase tracking-wider">SOS / Помощь</span>
+</button>
+</section>
+<!-- AI Assistant Card (Primary Interaction) -->
+<section class="bg-secondary-container text-on-secondary-container rounded-[24px] p-space-lg shadow-[0_8px_24px_rgba(0,109,118,0.1)] flex flex-col gap-space-md items-center text-center relative overflow-hidden">
+<!-- Decorative background element for softness -->
+<div class="absolute top-0 right-0 w-32 h-32 bg-surface-bright opacity-20 rounded-full -mr-16 -mt-16 pointer-events-none"></div>
+<div class="w-20 h-20 bg-surface-bright rounded-full flex items-center justify-center shadow-inner mb-2">
+<span aria-hidden="true" class="material-symbols-outlined text-[48px] text-secondary" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+</div>
+<p class="font-headline-md text-headline-md mb-2">
+                Я ассистент этого приложения, чем могу помочь?
+            </p>
+<button class="w-full min-h-[64px] bg-primary text-on-primary rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-space-xs shadow-md active:scale-95 transition-transform duration-150 ease-in-out mt-2">
+<span aria-hidden="true" class="material-symbols-outlined">mic</span>
+                Спросить ассистента
+            </button>
+</section>
+<!-- Medication Reminders (Daily Tasks) -->
+<section class="flex flex-col gap-space-sm">
+<h2 class="font-headline-md text-headline-md text-primary-container mb-2 flex items-center gap-2">
+<span aria-hidden="true" class="material-symbols-outlined">pill</span>
+                Ваши лекарства
+            </h2>
+<!-- Medication Card 1 (Pending) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm border-l-8 border-error-container flex items-center justify-between min-h-[88px]">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md-mobile text-on-surface">14:00</span>
+<span class="font-body-lg text-body-lg-mobile text-on-surface-variant">Аспирин (1 таблетка)</span>
+</div>
+<button aria-label="Отметить как принятое" class="w-14 h-14 rounded-full border-4 border-surface-variant flex items-center justify-center text-surface-variant hover:bg-surface-container active:scale-90 transition-all">
+<span aria-hidden="true" class="material-symbols-outlined text-3xl">check</span>
+</button>
+</div>
+<!-- Medication Card 2 (Taken) -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-sm border-l-8 border-secondary flex items-center justify-between min-h-[88px] opacity-75">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md-mobile text-on-surface line-through">09:00</span>
+<span class="font-body-lg text-body-lg-mobile text-on-surface-variant line-through">Витамин D</span>
+</div>
+<div class="w-14 h-14 rounded-full bg-secondary flex items-center justify-center text-on-secondary">
+<span aria-hidden="true" class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-gutter pb-safe h-24 bg-surface-container-lowest shadow-[0_-4px_12px_rgba(0,52,102,0.08)] rounded-t-xl">
+<!-- Active Item: Home -->
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-space-md py-space-xs min-w-[80px] scale-95 duration-150 ease-in-out" href="#">
+<span aria-hidden="true" class="material-symbols-outlined text-3xl mb-1" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-lg text-label-lg text-[14px]">Home</span>
+</a>
+<!-- Inactive Items -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-space-md py-space-xs min-w-[80px] hover:bg-surface-container rounded-xl transition-colors" href="#">
+<span aria-hidden="true" class="material-symbols-outlined text-3xl mb-1">smart_toy</span>
+<span class="font-label-lg text-label-lg text-[14px]">Assistant</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-space-md py-space-xs min-w-[80px] hover:bg-surface-container rounded-xl transition-colors" href="#">
+<span aria-hidden="true" class="material-symbols-outlined text-3xl mb-1">description</span>
+<span class="font-label-lg text-label-lg text-[14px]">Reports</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-space-md py-space-xs min-w-[80px] hover:bg-surface-container rounded-xl transition-colors" href="#">
+<span aria-hidden="true" class="material-symbols-outlined text-3xl mb-1">location_on</span>
+<span class="font-label-lg text-label-lg text-[14px]">Map</span>
+</a>
+</nav>
+</body></html>

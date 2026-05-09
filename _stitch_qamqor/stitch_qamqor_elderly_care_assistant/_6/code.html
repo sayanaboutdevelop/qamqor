@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+
+<html lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Qamqor - Дашборд опекуна</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config from Guidelines -->
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-fixed": "#002023",
+                      "on-tertiary-container": "#b1bdbd",
+                      "tertiary-container": "#424d4d",
+                      "on-secondary-fixed-variant": "#004f55",
+                      "error-container": "#ffdad6",
+                      "primary-container": "#1a4b84",
+                      "background": "#f8f9fa",
+                      "secondary-fixed-dim": "#7ed4dd",
+                      "tertiary-fixed": "#d9e5e5",
+                      "surface-bright": "#f8f9fa",
+                      "on-primary": "#ffffff",
+                      "on-surface-variant": "#424750",
+                      "on-error": "#ffffff",
+                      "on-secondary-container": "#006d76",
+                      "on-primary-fixed-variant": "#144780",
+                      "on-tertiary": "#ffffff",
+                      "primary": "#003466",
+                      "tertiary-fixed-dim": "#bdc9c9",
+                      "on-surface": "#191c1d",
+                      "inverse-surface": "#2e3132",
+                      "surface-container-low": "#f3f4f5",
+                      "surface-tint": "#335f99",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-container": "#97edf7",
+                      "secondary": "#006971",
+                      "outline": "#737781",
+                      "error": "#ba1a1a",
+                      "on-background": "#191c1d",
+                      "inverse-primary": "#a6c8ff",
+                      "surface-variant": "#e1e3e4",
+                      "surface-container-high": "#e7e8e9",
+                      "surface": "#f8f9fa",
+                      "on-primary-fixed": "#001c3b",
+                      "inverse-on-surface": "#f0f1f2",
+                      "primary-fixed": "#d5e3ff",
+                      "on-error-container": "#93000a",
+                      "on-tertiary-fixed-variant": "#3e4949",
+                      "primary-fixed-dim": "#a6c8ff",
+                      "on-tertiary-fixed": "#131d1e",
+                      "on-primary-container": "#93bcfc",
+                      "surface-container-highest": "#e1e3e4",
+                      "tertiary": "#2b3637",
+                      "surface-dim": "#d9dadb",
+                      "surface-container": "#edeeef",
+                      "secondary-fixed": "#9af0fa",
+                      "on-secondary": "#ffffff",
+                      "outline-variant": "#c3c6d1"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-mobile": "1.25rem",
+                      "space-xs": "0.5rem",
+                      "space-md": "1.5rem",
+                      "space-lg": "2rem",
+                      "space-sm": "1rem",
+                      "gutter": "1.5rem",
+                      "space-xl": "3rem",
+                      "margin-desktop": "5rem"
+              },
+              "fontFamily": {
+                      "label-lg": [
+                              "Atkinson Hyperlegible", "sans-serif"
+                      ],
+                      "body-lg-mobile": [
+                              "Atkinson Hyperlegible", "sans-serif"
+                      ],
+                      "body-lg": [
+                              "Atkinson Hyperlegible", "sans-serif"
+                      ],
+                      "body-md": [
+                              "Atkinson Hyperlegible", "sans-serif"
+                      ],
+                      "headline-lg": [
+                              "Atkinson Hyperlegible", "sans-serif"
+                      ],
+                      "headline-lg-mobile": [
+                              "Atkinson Hyperlegible", "sans-serif"
+                      ],
+                      "headline-md": [
+                              "Atkinson Hyperlegible", "sans-serif"
+                      ]
+              },
+              "fontSize": {
+                      "label-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg-mobile": [
+                              "20px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "36px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "30px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "28px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        body { font-family: 'Atkinson Hyperlegible', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 w-full flex justify-between items-center px-margin-mobile md:px-margin-desktop py-space-sm bg-surface shadow-sm transition-all duration-150 ease-in-out">
+<div class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary tracking-tight">
+            Qamqor
+        </div>
+<div class="flex items-center gap-4 text-primary">
+<button class="w-12 h-12 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors focus:outline-none focus:ring-2 focus:ring-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="account_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">account_circle</span>
+</button>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-grow flex flex-col md:flex-row w-full max-w-[1440px] mx-auto pb-24 md:pb-0 h-[calc(100vh-80px)]">
+<!-- Map Section (Left/Top) -->
+<section class="w-full md:w-2/3 lg:w-3/4 h-[409px] md:h-full relative bg-surface-container-low flex-shrink-0">
+<!-- Map Placeholder -->
+<div class="w-full h-full overflow-hidden relative">
+<img alt="Карта геолокации" class="w-full h-full object-cover object-center grayscale-[20%] opacity-80" data-alt="A highly detailed, clean, and professional digital map interface displayed on a tablet screen in light mode. The map shows a city street layout with soft teal and blue route highlights, providing excellent contrast. The overall aesthetic is minimalist, modern, and high-contrast, utilizing a palette of soft whites, light grays, and brand-aligned blues to ensure maximum legibility for elderly users and clarity for caregivers. Soft ambient shadows give depth to map markers." data-location="Almaty" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqmqeVbcSRYQpXztbJtMgVXb55_YqYr7RnAE3BpZ7eVytCRAokYlr8Z5S4O-J-U7dvV1EqE0PxNqLcpW1etxgI4DqTwElyNV9YR2KZWoWHh6OGwYj4prNubd0B6GmNInNkNrPtY3Jkrnx7mRDEPppX4Ejp9g0CS5Bl5Kvr8q6Sn9Pr799w1JUQtUmlx0rvjaDnNx0y-UOya1AdSD5057BcQZ2wOtiGd9YSTYUo0fuz4V0rOnU9K8ilYCZBn2wApsCTqe1lH4ezCu-V"/>
+<!-- User Marker Pin -->
+<div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+<div class="w-16 h-16 bg-primary rounded-full border-4 border-surface-container-lowest shadow-[0_8px_24px_rgba(0,52,102,0.2)] flex items-center justify-center mb-2 z-10 animate-pulse">
+<span class="material-symbols-outlined text-on-primary text-3xl" style="font-variation-settings: 'FILL' 1;">elderly</span>
+</div>
+<div class="bg-surface-container-lowest px-4 py-2 rounded-full shadow-lg border border-surface-dim whitespace-nowrap">
+<p class="font-label-lg text-label-lg text-on-surface">Бабушка • Дом</p>
+</div>
+</div>
+<!-- Map Controls -->
+<div class="absolute bottom-6 right-6 flex flex-col gap-3">
+<button class="w-14 h-14 bg-surface-container-lowest text-on-surface rounded-full shadow-lg border border-surface-dim flex items-center justify-center hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-2xl">my_location</span>
+</button>
+<div class="bg-surface-container-lowest rounded-xl shadow-lg border border-surface-dim flex flex-col overflow-hidden">
+<button class="w-14 h-14 text-on-surface flex items-center justify-center hover:bg-surface-container transition-colors border-b border-surface-dim">
+<span class="material-symbols-outlined text-2xl">add</span>
+</button>
+<button class="w-14 h-14 text-on-surface flex items-center justify-center hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-2xl">remove</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Dashboard Side Panel (Right/Bottom) -->
+<section class="w-full md:w-1/3 lg:w-1/4 h-auto md:h-full overflow-y-auto bg-surface flex flex-col gap-space-md p-margin-mobile md:p-space-md border-l border-surface-dim">
+<!-- Patient Header -->
+<div class="flex items-center justify-between mb-space-xs">
+<div>
+<h1 class="font-headline-md text-headline-md text-on-surface mb-1">Мария Ивановна</h1>
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-lg text-label-lg">В безопасности</span>
+</div>
+</div>
+<div class="w-16 h-16 rounded-full bg-tertiary-fixed overflow-hidden border-2 border-surface-container-highest flex-shrink-0 shadow-sm">
+<img alt="Фото профиля" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyxEXFv6r5C87i7lbOgEsycWUbcL932VYPJie1PF8hRvihN_DRo2FVU6ex-gRrv6S54nUoR2o61fdPHPQzjRp9f7HnP-bNVzDbCUjwR4EOjHw500pkRuZKD0sZL1fXgiwnBwh0sq3_ORS77q5GbYPJs57e7OylXI82F8zF5AOWS0JHy3UHoN4cWOnnrTF2obt4lDX3ZkA6--2glWatFMpLv6qkNLvk9RPpP8wnwOFz0yk62_Mz864_J8D_xxwNpyFD1CiCAuSlpchs"/>
+</div>
+</div>
+<!-- Primary Actions (Large Buttons for Accessibility) -->
+<div class="flex flex-col gap-space-sm">
+<button class="w-full min-h-[64px] bg-primary text-on-primary rounded-xl flex items-center justify-center gap-3 shadow-[0_8px_16px_rgba(0,52,102,0.15)] hover:bg-primary-container hover:text-on-primary-container transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">call</span>
+<span class="font-headline-md text-headline-md-mobile">Позвонить</span>
+</button>
+<button class="w-full min-h-[56px] bg-error-container text-on-error-container rounded-xl flex items-center justify-center gap-3 border border-error shadow-sm hover:bg-error hover:text-on-error transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">emergency</span>
+<span class="font-label-lg text-label-lg">Экстренный вызов</span>
+</button>
+</div>
+<!-- Health Status Bento Grid -->
+<div class="bg-surface-container-lowest rounded-[20px] p-space-md shadow-[0_4px_24px_rgba(0,0,0,0.04)] border border-surface-container-highest">
+<h2 class="font-label-lg text-label-lg text-on-surface-variant mb-space-sm flex items-center gap-2">
+<span class="material-symbols-outlined">vital_signs</span>
+                    Статус здоровья
+                </h2>
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Heart Rate -->
+<div class="bg-error-container/30 rounded-xl p-space-sm flex flex-col justify-between min-h-[100px]">
+<span class="material-symbols-outlined text-error text-2xl" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<div>
+<div class="font-headline-md text-headline-md text-on-surface">72 <span class="font-body-md text-body-md text-on-surface-variant">уд/м</span></div>
+<div class="font-body-md text-sm text-on-surface-variant mt-1">Пульс в норме</div>
+</div>
+</div>
+<!-- Device Battery -->
+<div class="bg-secondary-container/40 rounded-xl p-space-sm flex flex-col justify-between min-h-[100px]">
+<span class="material-symbols-outlined text-secondary text-2xl">battery_6_bar</span>
+<div>
+<div class="font-headline-md text-headline-md text-on-surface">85%</div>
+<div class="font-body-md text-sm text-on-surface-variant mt-1">Заряд браслета</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Medication Log -->
+<div class="bg-surface-container-lowest rounded-[20px] p-space-md shadow-[0_4px_24px_rgba(0,0,0,0.04)] border border-surface-container-highest">
+<div class="flex items-center justify-between mb-space-sm">
+<h2 class="font-label-lg text-label-lg text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined">medication</span>
+                        Принятые лекарства
+                    </h2>
+<span class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full text-sm font-label-lg">Сегодня</span>
+</div>
+<div class="flex flex-col gap-3">
+<!-- Medication Item Done -->
+<div class="flex items-center gap-4 bg-surface rounded-xl p-3 border border-surface-dim">
+<div class="w-[32px] h-[32px] rounded-lg bg-secondary text-on-secondary flex items-center justify-center flex-shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div class="flex-grow">
+<div class="font-label-lg text-label-lg text-on-surface line-through opacity-70">Лизиноприл</div>
+<div class="font-body-md text-sm text-on-surface-variant">08:00 • 1 таблетка</div>
+</div>
+</div>
+<!-- Medication Item Pending -->
+<div class="flex items-center gap-4 bg-primary-container/10 rounded-xl p-3 border border-primary/20 relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary"></div>
+<div class="w-[32px] h-[32px] rounded-lg border-2 border-outline-variant flex items-center justify-center flex-shrink-0 bg-surface-container-lowest">
+<!-- Empty checkbox -->
+</div>
+<div class="flex-grow">
+<div class="font-label-lg text-label-lg text-on-surface">Аторвастатин</div>
+<div class="font-body-md text-sm text-primary font-bold">14:00 • Ожидается</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Notifications -->
+<div class="bg-surface-container-lowest rounded-[20px] p-space-md shadow-[0_4px_24px_rgba(0,0,0,0.04)] border border-surface-container-highest mb-space-xl">
+<h2 class="font-label-lg text-label-lg text-on-surface-variant mb-space-sm flex items-center gap-2">
+<span class="material-symbols-outlined">notifications</span>
+                    Уведомления
+                </h2>
+<div class="flex flex-col gap-4">
+<div class="flex gap-3">
+<div class="mt-1 w-2 h-2 rounded-full bg-secondary flex-shrink-0"></div>
+<div>
+<p class="font-body-md text-body-md text-on-surface">Мария вышла на прогулку в парк.</p>
+<p class="text-sm text-on-surface-variant mt-1">10:45</p>
+</div>
+</div>
+<div class="w-full h-px bg-surface-dim"></div>
+<div class="flex gap-3">
+<div class="mt-1 w-2 h-2 rounded-full bg-outline-variant flex-shrink-0"></div>
+<div>
+<p class="font-body-md text-body-md text-on-surface">Давление измерено: 120/80.</p>
+<p class="text-sm text-on-surface-variant mt-1">Вчера, 19:30</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-gutter pb-safe h-24 bg-surface-container-lowest rounded-t-xl shadow-[0_-4px_12px_rgba(0,52,102,0.08)]">
+<!-- Active Nav Item (Home/Dashboard) -->
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-space-md py-space-xs transition-transform duration-200 active:scale-90" href="#">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-lg text-[14px]">Home</span>
+</a>
+<!-- Inactive Nav Items -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-space-md py-space-xs hover:bg-surface-container rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="smart_toy">smart_toy</span>
+<span class="font-label-lg text-[14px]">Assistant</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-space-md py-space-xs hover:bg-surface-container rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="description">description</span>
+<span class="font-label-lg text-[14px]">Reports</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-space-md py-space-xs hover:bg-surface-container rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="location_on">location_on</span>
+<span class="font-label-lg text-[14px]">Map</span>
+</a>
+</nav>
+</body></html>

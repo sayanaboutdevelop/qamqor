@@ -1,0 +1,91 @@
+- generic [active] [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e38] [cursor=pointer]:
+    - img [ref=e39]
+  - alert [ref=e42]
+  - main [ref=e202]:
+    - generic [ref=e203]:
+      - heading "Qamqor" [level=1] [ref=e204]
+      - generic [ref=e205]:
+        - button "ru" [ref=e206] [cursor=pointer]
+        - button "kz" [ref=e207] [cursor=pointer]
+        - button "account_circle" [ref=e208] [cursor=pointer]:
+          - generic [ref=e209]: account_circle
+    - generic [ref=e210]:
+      - button "emergency SOS / Көмек" [ref=e211] [cursor=pointer]:
+        - generic [ref=e212]: emergency
+        - generic [ref=e213]: SOS / Көмек
+      - generic [ref=e214]:
+        - generic [ref=e216]: smart_toy
+        - paragraph [ref=e217]: Я ассистент этого приложения, чем могу помочь?
+        - button "mic Ассистенттен сұрау" [ref=e218] [cursor=pointer]:
+          - generic [ref=e219]: mic
+          - text: Ассистенттен сұрау
+      - generic [ref=e220]:
+        - heading "pill Сіздің дәрілеріңіз" [level=2] [ref=e221]:
+          - generic [ref=e222]: pill
+          - text: Сіздің дәрілеріңіз
+        - article [ref=e223]:
+          - generic [ref=e224]:
+            - paragraph [ref=e225]: 08:00
+            - paragraph [ref=e226]: Амлодипин (5 мг)
+          - button "Дәріні қабылдадым" [disabled] [ref=e227]:
+            - generic [ref=e228]: check_circle
+        - article [ref=e229]:
+          - generic [ref=e230]:
+            - paragraph [ref=e231]: 13:00
+            - paragraph [ref=e232]: Метформин (500 мг)
+          - button "Дәріні қабылдадым" [disabled] [ref=e233]:
+            - generic [ref=e234]: check_circle
+        - article [ref=e235]:
+          - generic [ref=e236]:
+            - paragraph [ref=e237]: 20:00
+            - paragraph [ref=e238]: Витамин D (1000 МЕ)
+          - button "Дәріні қабылдадым" [ref=e239] [cursor=pointer]:
+            - generic [ref=e240]: check
+      - generic [ref=e241]:
+        - button "my_location Локацияны жаңарту 43.2389, 76.8897" [ref=e242] [cursor=pointer]:
+          - generic [ref=e243]: my_location
+          - generic [ref=e244]:
+            - generic [ref=e245]: Локацияны жаңарту
+            - generic [ref=e246]: 43.2389, 76.8897
+        - button "call Қамқоршы +77010000001" [ref=e247] [cursor=pointer]:
+          - generic [ref=e248]: call
+          - generic [ref=e249]:
+            - generic [ref=e250]: Қамқоршы
+            - generic [ref=e251]: "+77010000001"
+      - generic [ref=e253]:
+        - generic [ref=e254]:
+          - generic [ref=e256]: smart_toy
+          - generic [ref=e257]:
+            - heading "ИИ-ассистент" [level=2] [ref=e258]
+            - paragraph [ref=e259]: Ассистент жауабы анықтамалық, дәрігерді алмастырмайды.
+        - generic [ref=e260]:
+          - generic [ref=e261]:
+            - generic [ref=e263]: smart_toy
+            - generic [ref=e264]: Я ассистент этого приложения, чем могу помочь
+          - generic [ref=e265]:
+            - paragraph [ref=e266]: "Жиі сұрақтар:"
+            - button "Амлодипин қашан ішу керек?" [ref=e267] [cursor=pointer]
+            - button "Бұл дәрі не үшін?" [ref=e268] [cursor=pointer]
+            - button "Қан қысымын қалай өлшеймін?" [ref=e269] [cursor=pointer]
+        - generic [ref=e270]:
+          - textbox "Сұрағыңызды жазыңыз..." [ref=e272]
+          - button "Жіберу" [ref=e273] [cursor=pointer]:
+            - generic [ref=e274]: send
+    - navigation [ref=e275]:
+      - link "home Басты" [ref=e276] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e277]: home
+        - generic [ref=e278]: Басты
+      - link "smart_toy Ассистент" [ref=e279] [cursor=pointer]:
+        - /url: "#assistant"
+        - generic [ref=e280]: smart_toy
+        - generic [ref=e281]: Ассистент
+      - link "description Есеп" [ref=e282] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e283]: description
+        - generic [ref=e284]: Есеп
+      - link "location_on Карта" [ref=e285] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e286]: location_on
+        - generic [ref=e287]: Карта
